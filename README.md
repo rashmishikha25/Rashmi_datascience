@@ -1,5 +1,5 @@
 # Rashmi_datascience
-# Naincy_datasciencesummerinternship
+
 ## Fashion-MNIST Clothing Classification using Deep Learning
 
 ### Project Overview
